@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritional Psychiatry: A Comprehensive Lecture for Physicians</title>
+    <!-- Tailwind CSS CDN for modern, clean layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="font-bold text-teal-600 tracking-tight text-lg">Clinical Reference Library</span>
+            <a href="#speaker-profile" class="text-sm font-medium text-slate-600 hover:text-teal-600 transition">About the Speaker</a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Left Column: Content Outline (Sticky Sidebar) -->
+        <aside class="lg:col-span-1">
+            <div class="sticky top-24 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Lecture Modules</h3>
+                <nav class="space-y-1">
+                    <a href="#introduction" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">1. Introduction & Core Concepts</a>
+                    <a href="#axis" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">2. The Brain–Gut–Immune Axis</a>
+                    <a href="#pathophysiology" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">3. Mechanisms of Pathophysiology</a>
+                    <a href="#micronutrients" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">4. Critical Micronutrients</a>
+                    <a href="#diet-patterns" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">5. Dietary Patterns & Microbiome</a>
+                    <a href="#disorders" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">6. Conditions & Practical Assessment</a>
+                    <a href="#interactions" class="block px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-teal-600 rounded-lg transition">7. Drug-Nutrient Interactions</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Right Column: Lecture Content & Speaker Profile -->
+        <div class="lg:col-span-2 space-y-12">
+            
+            <!-- Speaker Profile Hero Section -->
+            <section id="speaker-profile" class="bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6 sm:p-8 rounded-2xl shadow-md border border-slate-700">
+                <div class="flex flex-col sm:flex-row items-center gap-6">
+                    <img class="w-28 h-28 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-teal-500 shadow-lg shrink-0" src="https://i.ibb.co/Wvk1qLDZ/IMG-20260522-WA0003.jpg" alt="Dr. Hamid Fazal">
+                    <div class="space-y-2 text-center sm:text-left">
+                        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Dr. Hamid Fazal</h1>
+                        <p class="text-teal-400 font-medium text-sm">MBBS, MD (USA), PGD (Nutrition)</p>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed font-light">
+                            Physician working at the intersection of chronic disease and mental health. Experienced in ICU medicine, CKD, and dialysis care, with 4 years as OPD In-charge managing chronic illnesses. Actively involved in psychiatry community outreach services for neurodevelopmental, neurocognitive, and behavioral disorders. Passionate about utilizing AI-assisted clinical education resources for healthcare professionals globally.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Lecture Content Card -->
+            <article class="bg-white p-6 sm:p-10 rounded-2xl border border-slate-200 shadow-sm space-y-10">
+                
+                <!-- Lecture Header -->
+                <div class="border-b border-slate-100 pb-6">
+                    <span class="text-xs font-bold text-teal-600 tracking-widest uppercase">Comprehensive Clinical Lecture</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Nutritional Psychiatry</h2>
+                    <p class="text-slate-500 text-base mt-2 font-medium">The Role of Diet, Gut Health & Metabolism in Mental Illness</p>
+                </div>
+
+                <!-- Module 1 -->
+                <section id="introduction" class="scroll-mt-20 space-y-4">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">What is Nutritional Psychiatry?</h3>
+                    <p class="text-slate-600 leading-relaxed">Nutritional Psychiatry is an emerging clinical field exploring the metabolic and biological relationships between diet, nutrients, the gut microbiome, systemic inflammation, and brain function.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-5 rounded-xl">
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Key Drivers Explored:</h4>
+                            <ul class="list-disc list-inside text-xs text-slate-600 space-y-1">
+                                <li>Dietary and micronutrient intake</li>
+                                <li>Gut microbiome homeostasis</li>
+                                <li>Systemic metabolic status</li>
+                                <li>Chronic neuroinflammation</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-sm text-slate-700 mb-2">Established Risks:</h4>
+                            <ul class="list-disc list-inside text-xs text-slate-600 space-y-1">
+                                <li>Poor diet correlates with depression/anxiety</li>
+                                <li>Increases risks for ADHD & cognitive decline</li>
+                                <li>Exacerbates metabolic dysfunction</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50/50 border border-teal-100 p-4 rounded-xl text-xs text-slate-700 leading-relaxed">
+                        <strong class="text-teal-800 block mb-1">Physiological Notice:</strong>
+                        The human brain is a highly metabolically active organ, consuming roughly 20% of total basal body energy. This high consumption rate leaves it uniquely vulnerable to poor micronutrient availability, systemic oxidative stress, and circulating inflammatory markers.
+                    </div>
+                </section>
+
+                <!-- Module 2 -->
+                <section id="axis" class="scroll-mt-20 space-y-4">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">The Brain–Gut–Immune Axis</h3>
+                    <p class="text-slate-600 leading-relaxed">Bidirectional communication occurs along the gut-brain axis via multiple specialized physiological pathways:</p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-600 pl-2">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-teal-500 rounded-full"></span> Vagus nerve signaling</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-teal-500 rounded-full"></span> Circulating immune cytokines</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-teal-500 rounded-full"></span> Enteric endocrine hormones</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-teal-500 rounded-full"></span> Microbial metabolites (e.g., SCFAs)</li>
+                    </ul>
+                    <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl flex items-start gap-3">
+                        <span class="text-amber-600 font-bold text-lg leading-none">!</span>
+                        <p class="text-xs text-amber-900 font-medium leading-relaxed">
+                            <strong>Clinical Highlight:</strong> Approximately 90% of the body's total serotonin production occurs within the enteric nervous system and gut tissues. The composition of the gut microbiota significantly modulates systemic mood, baseline anxiety, cognitive processing speed, and the physiological stress response.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Module 3 -->
+                <section id="pathophysiology" class="scroll-mt-20 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">Mechanisms of Pathophysiology</h3>
+                    
+                    <div class="space-y-3">
+                        <h4 class="font-semibold text-slate-800 text-sm">1. Inflammatory Cascade & Neurotransmission</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Pro-inflammatory cytokines (including <strong>IL-6, TNF-&alpha;, and CRP</strong>) are frequently elevated in patients diagnosed with Major Depressive Disorder, Bipolar Disorder, and Schizophrenia. This sustained inflammatory cascade accelerates indolamine 2,3-dioxygenase activation, reducing central serotonin synthesis and driving dopamine dysregulation, which clinically presents as profound brain fog, fatigue, and executive dysfunction.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="font-semibold text-slate-800 text-sm">2. Central Oxidative Stress</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">The brain’s unique combination of high oxygen consumption and lipid-dense parenchyma renders it highly susceptible to lipid peroxidation and oxidative degradation. This process contributes directly to neurodegeneration and cognitive decline. Key endogenous protective micronutrients include Omega-3 fatty acids, Vitamins C & E, Selenium, Zinc, and dietary polyphenols.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="font-semibold text-slate-800 text-sm">3. Insulin Resistance ("Type 3 Diabetes")</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Peripheral and central insulin resistance disrupts glucose transport across the blood-brain barrier. This metabolic defect correlates tightly with cognitive impairment, Alzheimer's disease pathology, and mood dysregulation. The downstream structural consequences include chronic low-grade neuroinflammation, progressive mitochondrial dysfunction, and significantly blunted neuroplasticity.</p>
+                    </div>
+                </section>
+
+                <!-- Module 4 -->
+                <section id="micronutrients" class="scroll-mt-20 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">Critical Micronutrients in Psychiatric Care</h3>
+                    
+                    <div class="overflow-x-auto border border-slate-200 rounded-xl">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="bg-slate-50 border-b border-slate-200 text-slate-700 font-semibold">
+                                    <th class="p-3">Nutrient / Biomarker</th>
+                                    <th class="p-3">Target Clinical Use</th>
+                                    <th class="p-3">Primary Mechanism</th>
+                                    <th class="p-3">Clinical Pearls</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-slate-600">
+                                <tr>
+                                    <td class="p-3 font-semibold text-slate-900">Omega-3 Fatty Acids</td>
+                                    <td class="p-3">MDD, Bipolar, ADHD</td>
+                                    <td class="p-3">Reduces inflammatory cascades; improves cell membrane fluidity</td>
+                                    <td class="p-3">EPA-rich options yield superior outcomes; dose range: 1–2 g/day.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-slate-900">Vitamin D</td>
+                                    <td class="p-3">Depression, Fatigue</td>
+                                    <td class="p-3">Neurosteroid action; gene expression regulation</td>
+                                    <td class="p-3">Dose: 1,000–5,000 IU/day based on deficiency. Track serum Ca / Vit D.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-slate-900">Vitamin B12 & Folate</td>
+                                    <td class="p-3">Treatment-Resistant MDD</td>
+                                    <td class="p-3">One-carbon metabolism; methylation pathways</td>
+                                    <td class="p-3">High risk in Metformin/PPI use. L-methylfolate dosing: 7.5–15 mg/day.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-slate-900">Magnesium</td>
+                                    <td class="p-3">Anxiety, Insomnia</td>
+                                    <td class="p-3">NMDA receptor modulation; stress response reduction</td>
+                                    <td class="p-3">Glycinate and Citrate provide superior bioavailability.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold text-slate-900">Zinc & Iron</td>
+                                    <td class="p-3">ADHD, Mood Support</td>
+                                    <td class="p-3">Neurotransmitter co-factors (Dopamine/Serotonin)</td>
+                                    <td class="p-3">Evaluate baseline serum Ferritin even if hemoglobin is within normal limits.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Module 5 -->
+                <section id="diet-patterns" class="scroll-mt-20 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">Dietary Patterns & Clinical Evidence</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 border border-slate-200 rounded-xl space-y-2">
+                            <h4 class="font-bold text-sm text-teal-600">The Mediterranean Archetype</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Backed by robust clinical evidence (e.g., the SMILES Trial), a diet rich in monounsaturated fats (olive oil), high fiber, lean fish, and diverse polyphenols significantly lowers absolute depression scores and reduces systemic vascular inflammation.</p>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-xl space-y-2">
+                            <h4 class="font-bold text-sm text-amber-600">Ultra-Processed Food Impact</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Diets high in refined carbohydrates, trans fats, and artificial emulsifiers damage endothelial linings, increase intestinal permeability ("leaky gut"), and elevate circulating pro-inflammatory cytokines.</p>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-xl space-y-2">
+                            <h4 class="font-bold text-sm text-indigo-600">Therapeutic Ketogenic Diets</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Emerging utility in treatment-resistant bipolar disorder and schizophrenia. Shift central metabolism away from glucose dependency to ketone utilization, optimizing mitochondrial ATP output and reducing neuroinflammation.</p>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-xl space-y-2">
+                            <h4 class="font-bold text-sm text-emerald-600">Psychobiotics & Microbiome</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Targeted therapeutic supplementation of specialized probiotic strains (e.g., <i>Lactobacillus</i>, <i>Bifidobacterium</i>) shows promise in modulating central HPA axis reactivity and enhancing baseline stress tolerance.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Module 6 -->
+                <section id="disorders" class="scroll-mt-20 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">Condition Management & Assessment</h3>
+                    
+                    <div class="bg-slate-50 p-6 rounded-xl space-y-4">
+                        <h4 class="font-semibold text-slate-800 text-sm">Practical Consultation Checklist</h4>
+                        <div class="grid grid-cols-2 gap-3 text-xs text-slate-600">
+                            <div class="flex items-center gap-2">✔ Overall dietary quality & fiber index</div>
+                            <div class="flex items-center gap-2">✔ Refined sugar load & glycemic stability</div>
+                            <div class="flex items-center gap-2">✔ Sleep architecture & hygiene</div>
+                            <div class="flex items-center gap-2">✔ Exercise duration & physical activity</div>
+                            <div class="flex items-center gap-2">✔ GI symptoms & signs of dysbiosis</div>
+                            <div class="flex items-center gap-2">✔ Caffeine, alcohol, & prescription use</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="font-semibold text-slate-800 text-sm">Recommended Laboratory Assessment Panel</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">To ensure comprehensive rule-out of mimic pathologies, evaluate: <strong>CBC, Serum Ferritin, Vitamin B12, Total Folate, 25-hydroxyvitamin D, HbA1c, Fasting Lipid Profile, TSH, and High-Sensitivity CRP.</strong></p>
+                    </div>
+                </section>
+
+                <!-- Module 7 -->
+                <section id="interactions" class="scroll-mt-20 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 border-l-4 border-teal-500 pl-3">Critical Drug–Nutrient Interactions</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                        <div class="p-4 bg-slate-50 rounded-xl">
+                            <span class="font-bold text-slate-900 block mb-1">Metformin & PPIs</span>
+                            <span class="text-slate-600">Chronic usage significantly reduces ileal absorption of Vitamin B12 and Magnesium, mimicking cognitive decline or treatment resistance.</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl">
+                            <span class="font-bold text-slate-900 block mb-1">Atypical Antipsychotics</span>
+                            <span class="text-slate-600">Agents like Olanzapine and Valproate induce profound shifts in insulin sensitivity, driving rapid metabolic syndrome and weight gain.</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl">
+                            <span class="font-bold text-slate-900 block mb-1">Lithium & MAOIs</span>
+                            <span class="text-slate-600">Require absolute monitoring of renal fluid/sodium homeostatic balance and strict avoidance of high-tyramine containing food products.</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Conclusion Summary -->
+                <section class="border-t border-slate-100 pt-6 bg-teal-900 text-white p-6 rounded-xl space-y-3">
+                    <h4 class="font-bold text-lg">Conclusion & Clinical Summary</h4>
+                    <p class="text-xs text-teal-100 leading-relaxed font-light">Nutritional Psychiatry shifts mental healthcare away from an isolated, symptom-only approach toward a whole-body brain health clinical paradigm. The future medical professional must thoroughly master the complex pathways of metabolism, systemic inflammation, gut health, and micronutrient tracking alongside standard evidence-based psychopharmacology.</p>
+                </section>
+
+                <!-- Academic References -->
+                <section class="text-xs text-slate-500 space-y-2 pt-4 border-t border-slate-100">
+                    <p class="font-semibold text-slate-700">Suggested Reading & References:</p>
+                    <ul class="list-disc list-inside space-y-1">
+                        <li>The SMILES Trial — Jacka et al., BMC Medicine (Mediterranean Diet & Depression validation)</li>
+                        <li>The Lancet Psychiatry — Comprehensive reviews on dietary guidance in mental illness</li>
+                        <li>International Society for Nutritional Psychiatry Research (ISNPR) Guidance Manuals</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 text-center mt-20">
+        <p>&copy; 2026 Dr. Hamid Fazal. Open Access Clinical Reference Content distributed under MIT License.</p>
+    </footer>
+
+</body>
+</html>
+
